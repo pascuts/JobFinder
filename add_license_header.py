@@ -1,7 +1,7 @@
 from pathlib import Path
 
 # Change this path to your target repository or project directory
-TARGET_DIR = Path(r"C:\Users\Fujitsu\source\repos\PythonModules\JobSeachPy")
+TARGET_DIR = Path(r"..\JobSeachPy")
 
 LICENSE_HEADER = """# ------------------------------------------------------------------------------
 # Copyright (c) 2026 Adrian Pascut (ESLAMERA LIMITED). All rights reserved.
